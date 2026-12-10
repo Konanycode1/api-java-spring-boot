@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: api
+  datasource:
+    url: jdbc:mysql://localhost:3306/hr_db
+    username: root
+    password: qwertyuiop
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 9000
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+logging:
+  level:
+    root: error
+    com.firstjava: INFO
+    org.springframework.boot.web.embedded.tomcat: INFO
